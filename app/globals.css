@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background-color: #f7f1df;
+  color: #101010;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: #c9ff35; color: #101010; }
+
+input, textarea, select, button {
+  font: inherit;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+}
